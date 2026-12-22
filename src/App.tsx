@@ -2,9 +2,9 @@
  * The RedCat hub: an index of the twelve Davilex RedCat titles.
  *
  * Each entry becomes its own repo and its own Netlify site; this page is the
- * front door that links to whichever ports are live. Today that is five:
+ * front door that links to whichever ports are live. Today that is six:
  * De Razende Rekenrace, De Spannende Stedentocht, De Woeste Woordenbrij,
- * Het Levende Kleurboek, and De Knallende Komeet — the Megapack 3 bonus audio-cd.
+ * Het Levende Kleurboek, De Toffe Tijdreis, and De Knallende Komeet — the Megapack 3 bonus audio-cd.
  */
 
 interface Title {
@@ -52,7 +52,11 @@ const PACKS: Pack[] = [
   {
     naam: "Megapack 2", jaar: "1998",
     titels: [
-      { naam: "De Toffe Tijdreis", vak: "Reis door de vaderlandse geschiedenis.", jaar: "1997", url: null },
+      {
+        naam: "De Toffe Tijdreis", vak: "Reis door de vaderlandse geschiedenis.", jaar: "1998",
+        // The time-travel port, proxied to redcat-tijdreis.netlify.app.
+        url: "https://redcat.robertspier.nl/de-toffe-tijdreis/",
+      },
       { naam: "Het Machtige Monumenten Mysterie", vak: "Leer Engels tussen beroemde monumenten.", jaar: "1997", url: null },
       { naam: "De Europese Stedentocht", vak: "Topografie, nu door heel Europa.", jaar: "1998", url: null },
       { naam: "De Brutale Bankroof", vak: "Rekenen met geld na een brutale bankroof.", jaar: "1998", url: null },
@@ -105,7 +109,7 @@ export default function App() {
         <p className="intro">
           De klassieke RedCat-spellen, stuk voor stuk nagebouwd in de
           browser, met originele graphics, origineel geluid en originele
-          spelregels. Vijf titels zijn speelbaar; de rest van de twaalf
+          spelregels. Zes titels zijn speelbaar; de rest van de twaalf
           staat nog in de kast.
         </p>
       </header>

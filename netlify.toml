@@ -76,6 +76,16 @@
   status = 301
 
 [[redirects]]
+  from = "/de-toffe-tijdreis/*"
+  to = "https://redcat-tijdreis.netlify.app/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/de-toffe-tijdreis"
+  to = "/de-toffe-tijdreis/"
+  status = 301
+
+[[redirects]]
   from = "/de-knallende-komeet/*"
   to = "https://redcat-knallende-komeet.netlify.app/:splat"
   status = 200

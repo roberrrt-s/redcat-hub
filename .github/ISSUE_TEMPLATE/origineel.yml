@@ -15,7 +15,12 @@ body:
     attributes:
       label: Welke titel?
       options:
+        - De Razende Rekenrace
         - De Spannende Stedentocht
+        - De Woeste Woordenbrij
+        - Het Levende Kleurboek
+        - De Toffe Tijdreis
+        - De Knallende Komeet
     validations:
       required: true
   - type: textarea
