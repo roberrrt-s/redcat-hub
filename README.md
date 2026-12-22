@@ -2,10 +2,11 @@
 
 The front door of the RedCat browser-port project: one page listing the twelve
 Davilex RedCat titles (1996–1998), linking to whichever ports are live. Each
-port lives in its own repo and deploys as its own Netlify site; this hub only
-navigates.
+port lives in its own repo; this one publishes them all together with the hub.
 
-Currently live: **De Spannende Stedentocht**.
+Currently live: **De Razende Rekenrace**, **De Spannende Stedentocht**,
+**De Woeste Woordenbrij**, **Het Levende Kleurboek**, **De Toffe Tijdreis** and
+**De Knallende Komeet**.
 
 This is also the **public issue tracker for all the ports** — the port repos
 themselves stay private (they hold the reverse-engineering work), so bugs,
@@ -28,10 +29,26 @@ npm run dev
 
 ## Deploy
 
-Git-connected Netlify CI (`netlify.toml` holds build, headers and caching).
-The game ports do NOT use CI — their assets are generated from the original
-discs and are pushed with `netlify deploy --prod` from a machine that has
-them; see the Stedentocht repo for that story.
+One Cloudflare Pages project, `redcat-hub`, holds the hub and every live game as
+a folder:
+
+```bash
+npm run build   # the hub
+npm run site    # hub + games into site/
+npx wrangler pages deploy site --project-name redcat-hub --branch main
+```
+
+`npm run site` copies each game's own `web/dist`, so build a changed game in its
+repo first; it stops if a build is missing or older than its source. A new game
+is one line in [`scripts/build-site.mjs`](scripts/build-site.mjs) plus its `url`
+in `src/App.tsx`.
+
+This has to run on a machine that has the game data. That is generated from the
+original discs and never committed, so CI can't build it.
+
+[`cloudflare/_worker.js`](cloudflare/_worker.js) answers range requests, which
+Pages doesn't. Without it, films and CD tracks can't be skipped through and
+iPhones may not play them.
 
 All game content © Davilex. This project is a technical reconstruction for
 preservation's sake.

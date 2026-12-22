@@ -28,24 +28,23 @@ const PACKS: Pack[] = [
     titels: [
       {
         naam: "De Razende Rekenrace", vak: "Race tegen Brutus en Max en oefen rekenen in de garage.", jaar: "1996",
-        // The race port, proxied to redcat-rekenrace.netlify.app.
-        url: "https://redcat.robertspier.nl/de-razende-rekenrace/",
+        // The race port, from ../RedCatRazendeRekenrace.
+        url: "/de-razende-rekenrace/",
       },
       {
         naam: "De Spannende Stedentocht", vak: "Zoek de kaartstukken bij elkaar in de twaalf provincies.", jaar: "1997",
-        // Served on the canonical domain via the netlify.toml proxy to
-        // redcat-stedentocht.netlify.app.
-        url: "https://redcat.robertspier.nl/de-spannende-stedentocht/",
+        // The topography port, from ../RedCatSpannendeStedentocht.
+        url: "/de-spannende-stedentocht/",
       },
       {
         naam: "De Woeste Woordenbrij", vak: "Haal je gestolen letters terug en oefen spelling.", jaar: "1996",
-        // The word-maze port, proxied to redcat-woordenbrij.netlify.app.
-        url: "https://redcat.robertspier.nl/de-woeste-woordenbrij/",
+        // The word-maze port, from ../RedCatWoesteWoordenbrij.
+        url: "/de-woeste-woordenbrij/",
       },
       {
         naam: "Het Levende Kleurboek", vak: "Een kleurboek waarvan de platen tot leven komen.", jaar: "1996",
-        // The colouring-book port, proxied to redcat-kleurboek.netlify.app.
-        url: "https://redcat.robertspier.nl/het-levende-kleurboek/",
+        // The colouring-book port, from ../RedCatLevendeKleurboek.
+        url: "/het-levende-kleurboek/",
       },
     ],
   },
@@ -54,8 +53,8 @@ const PACKS: Pack[] = [
     titels: [
       {
         naam: "De Toffe Tijdreis", vak: "Reis door de vaderlandse geschiedenis.", jaar: "1998",
-        // The time-travel port, proxied to redcat-tijdreis.netlify.app.
-        url: "https://redcat.robertspier.nl/de-toffe-tijdreis/",
+        // The time-travel port, from ../RedCatToffeTijdreis.
+        url: "/de-toffe-tijdreis/",
       },
       { naam: "Het Machtige Monumenten Mysterie", vak: "Leer Engels tussen beroemde monumenten.", jaar: "1997", url: null },
       { naam: "De Europese Stedentocht", vak: "Topografie, nu door heel Europa.", jaar: "1998", url: null },
@@ -70,8 +69,8 @@ const PACKS: Pack[] = [
       { naam: "De Reusachtige Letterraket", vak: "Woordenschat aan boord van de letterraket.", jaar: "1998", url: null },
       {
         naam: "De Knallende Komeet", vak: "Liedjes en verhalen van RedCat, Brutus en Max — de bonus-audio-cd.", jaar: "1998",
-        // The audio-cd port, proxied to redcat-knallende-komeet.netlify.app.
-        url: "https://redcat.robertspier.nl/de-knallende-komeet/",
+        // The audio-cd port, from ../RedCatKnallendeKomeet.
+        url: "/de-knallende-komeet/",
       },
     ],
   },
