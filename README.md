@@ -6,7 +6,8 @@ port lives in its own repo; this one publishes them all together with the hub.
 
 Currently live: **De Razende Rekenrace**, **De Spannende Stedentocht**,
 **De Woeste Woordenbrij**, **Het Levende Kleurboek**, **De Toffe Tijdreis**,
-**Het Machtige Monumenten Mysterie** and **De Knallende Komeet**.
+**Het Machtige Monumenten Mysterie**, **De Europese Stedentocht** and
+**De Knallende Komeet**.
 
 This is also the **public issue tracker for all the ports** — the port repos
 themselves stay private (they hold the reverse-engineering work), so bugs,
