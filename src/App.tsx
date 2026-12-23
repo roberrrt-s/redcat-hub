@@ -2,10 +2,10 @@
  * The RedCat hub: an index of the twelve Davilex RedCat titles.
  *
  * Each entry becomes its own repo and a folder of this site; this page is the
- * front door that links to whichever ports are live. Today that is eight:
+ * front door that links to whichever ports are live. Today that is nine:
  * De Razende Rekenrace, De Spannende Stedentocht, De Woeste Woordenbrij,
  * Het Levende Kleurboek, De Toffe Tijdreis, Het Machtige Monumenten Mysterie,
- * De Europese Stedentocht, and De Knallende Komeet — the Megapack 3 bonus audio-cd.
+ * De Europese Stedentocht, De Brutale Bankroof, and De Knallende Komeet — the Megapack 3 bonus audio-cd.
  */
 
 interface Title {
@@ -67,7 +67,11 @@ const PACKS: Pack[] = [
         // The European topography port, from ../RedCatEuropeseStedentocht.
         url: "/de-europese-stedentocht/",
       },
-      { naam: "De Brutale Bankroof", vak: "Rekenen met geld na een brutale bankroof.", jaar: "1998", url: null },
+      {
+        naam: "De Brutale Bankroof", vak: "Vlieg langs de planeten en haal de buit van Brutus en Max terug.", jaar: "1998",
+        // The space shooter, from ../RedCatBrutaleBankroof.
+        url: "/de-brutale-bankroof/",
+      },
     ],
   },
   {
@@ -117,7 +121,7 @@ export default function App() {
         <p className="intro">
           De klassieke RedCat-spellen, stuk voor stuk nagebouwd in de
           browser, met originele graphics, origineel geluid en originele
-          spelregels. Acht titels zijn speelbaar; de rest van de twaalf
+          spelregels. Negen titels zijn speelbaar; de rest van de twaalf
           staat nog in de kast.
         </p>
       </header>

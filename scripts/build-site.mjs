@@ -1,4 +1,4 @@
-// Combines the hub and the eight live games into one folder, `site/`, for
+// Combines the hub and the nine live games into one folder, `site/`, for
 // Cloudflare Pages:
 //
 //   npm run site
@@ -24,6 +24,7 @@ const GAMES = [
   { slug: "de-toffe-tijdreis", repo: "RedCatToffeTijdreis", media: ["data/films/*"] },
   { slug: "het-machtige-monumenten-mysterie", repo: "RedCatMachtigeMonumentenMysterie", media: ["data/films/*"] },
   { slug: "de-europese-stedentocht", repo: "RedCatEuropeseStedentocht", media: ["data/films/*"] },
+  { slug: "de-brutale-bankroof", repo: "RedCatBrutaleBankroof", media: ["data/films/*"] },
   { slug: "de-knallende-komeet", repo: "RedCatKnallendeKomeet", media: ["data/audio/*"] },
 ];
 
