@@ -5,8 +5,8 @@ Davilex RedCat titles (1996–1998), linking to whichever ports are live. Each
 port lives in its own repo; this one publishes them all together with the hub.
 
 Currently live: **De Razende Rekenrace**, **De Spannende Stedentocht**,
-**De Woeste Woordenbrij**, **Het Levende Kleurboek**, **De Toffe Tijdreis** and
-**De Knallende Komeet**.
+**De Woeste Woordenbrij**, **Het Levende Kleurboek**, **De Toffe Tijdreis**,
+**Het Machtige Monumenten Mysterie** and **De Knallende Komeet**.
 
 This is also the **public issue tracker for all the ports** — the port repos
 themselves stay private (they hold the reverse-engineering work), so bugs,

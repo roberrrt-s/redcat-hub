@@ -1,4 +1,4 @@
-// Combines the hub and the six live games into one folder, `site/`, for
+// Combines the hub and the seven live games into one folder, `site/`, for
 // Cloudflare Pages:
 //
 //   npm run site
@@ -22,6 +22,7 @@ const GAMES = [
   { slug: "de-woeste-woordenbrij", repo: "RedCatWoesteWoordenbrij", media: ["data/films/*"] },
   { slug: "het-levende-kleurboek", repo: "RedCatLevendeKleurboek", media: ["data/films/*"] },
   { slug: "de-toffe-tijdreis", repo: "RedCatToffeTijdreis", media: ["data/films/*"] },
+  { slug: "het-machtige-monumenten-mysterie", repo: "RedCatMachtigeMonumentenMysterie", media: ["data/films/*"] },
   { slug: "de-knallende-komeet", repo: "RedCatKnallendeKomeet", media: ["data/audio/*"] },
 ];
 

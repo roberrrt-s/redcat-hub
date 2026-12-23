@@ -20,6 +20,7 @@ body:
         - De Woeste Woordenbrij
         - Het Levende Kleurboek
         - De Toffe Tijdreis
+        - Het Machtige Monumenten Mysterie
         - De Knallende Komeet
     validations:
       required: true
