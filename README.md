@@ -40,8 +40,14 @@ npx wrangler pages deploy site --project-name redcat-hub --branch main
 
 `npm run site` copies each game's own `web/dist`, so build a changed game in its
 repo first; it stops if a build is missing or older than its source. A new game
-is one line in [`scripts/build-site.mjs`](scripts/build-site.mjs) plus its `url`
-in `src/App.tsx`.
+is one line in [`scripts/build-site.mjs`](scripts/build-site.mjs), its `url` and
+the count in `src/App.tsx`, the description and structured data in `index.html`,
+its `og-<slug>.jpg` in `public/`, the dropdowns in `.github/ISSUE_TEMPLATE/` and
+the list above.
+
+An upload is always the whole site, every game as it is built on this machine at
+that moment. A push publishes nothing: the project isn't connected to Git. To go
+back, pick an earlier deployment in Cloudflare's dashboard.
 
 This has to run on a machine that has the game data. That is generated from the
 original discs and never committed, so CI can't build it.

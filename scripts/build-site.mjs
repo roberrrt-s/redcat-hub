@@ -74,7 +74,7 @@ writeFileSync(
   ) + "\n",
 );
 
-// The same rules as each port's netlify.toml. No two may set Cache-Control for
+// The cache rules. No two may set Cache-Control for
 // one file: Pages would join the values with a comma.
 const cache = (path, seconds, more = "") =>
   `${path}\n  Cache-Control: public, max-age=${seconds}${more}\n`;

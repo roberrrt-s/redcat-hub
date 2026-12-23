@@ -1,7 +1,7 @@
 /**
  * The RedCat hub: an index of the twelve Davilex RedCat titles.
  *
- * Each entry becomes its own repo and its own Netlify site; this page is the
+ * Each entry becomes its own repo and a folder of this site; this page is the
  * front door that links to whichever ports are live. Today that is seven:
  * De Razende Rekenrace, De Spannende Stedentocht, De Woeste Woordenbrij,
  * Het Levende Kleurboek, De Toffe Tijdreis, Het Machtige Monumenten Mysterie, and De Knallende Komeet — the Megapack 3 bonus audio-cd.
