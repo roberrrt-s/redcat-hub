@@ -38,6 +38,7 @@ a folder:
 npm run build   # the hub
 npm run site    # hub + games into site/
 npx wrangler pages deploy site --project-name redcat-hub --branch main
+npm run check   # a minute later: every file, the headers, the links
 ```
 
 `npm run site` copies each game's own `web/dist`, so build a changed game in its
@@ -46,6 +47,12 @@ is one line in [`scripts/build-site.mjs`](scripts/build-site.mjs), its `url` and
 the count in `src/App.tsx`, the description and structured data in `index.html`,
 its `og-<slug>.jpg` in `public/`, the dropdowns in `.github/ISSUE_TEMPLATE/` and
 the list above.
+
+Try a new game here first, from another folder (it leaves a `.wrangler/` where it
+stands): `npx wrangler pages dev <this folder>/site --port 8788`, and then
+`npm run check http://localhost:8788/` and the game's own browser checks. A
+missing file is a 404 there, where Vite answers with the page. One thing it
+doesn't show: a Mac takes `Naam.webp` for `naam.webp`, and Cloudflare doesn't.
 
 An upload is always the whole site, every game as it is built on this machine at
 that moment. A push publishes nothing: the project isn't connected to Git. To go
