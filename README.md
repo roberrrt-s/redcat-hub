@@ -1,13 +1,14 @@
 # redcat-hub
 
 The front door of the RedCat browser-port project: one page listing the twelve
-Davilex RedCat titles (1996–1998), linking to whichever ports are live. Each
+Davilex RedCat titles (1996–2000), linking to the ports. Each
 port lives in its own repo; this one publishes them all together with the hub.
 
-Currently live: **De Razende Rekenrace**, **De Spannende Stedentocht**,
+All twelve are live: **De Razende Rekenrace**, **De Spannende Stedentocht**,
 **De Woeste Woordenbrij**, **Het Levende Kleurboek**, **De Toffe Tijdreis**,
 **Het Machtige Monumenten Mysterie**, **De Europese Stedentocht**,
-**De Brutale Bankroof** and **De Knallende Komeet**.
+**De Brutale Bankroof**, **De Duistere Dierendiefstal**, **De Snelle Sommenrace**,
+**De Reusachtige Letterraket** and **De Knallende Komeet**.
 
 This is also the **public issue tracker for all the ports** — the port repos
 themselves stay private (they hold the reverse-engineering work), so bugs,

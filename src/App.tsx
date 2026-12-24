@@ -2,10 +2,8 @@
  * The RedCat hub: an index of the twelve Davilex RedCat titles.
  *
  * Each entry becomes its own repo and a folder of this site; this page is the
- * front door that links to whichever ports are live. Today that is nine:
- * De Razende Rekenrace, De Spannende Stedentocht, De Woeste Woordenbrij,
- * Het Levende Kleurboek, De Toffe Tijdreis, Het Machtige Monumenten Mysterie,
- * De Europese Stedentocht, De Brutale Bankroof, and De Knallende Komeet — the Megapack 3 bonus audio-cd.
+ * front door that links to them. Since 2026-12-24 all twelve are live: eleven
+ * games, and De Knallende Komeet, the Megapack 3 bonus audio-cd.
  */
 
 interface Title {
@@ -75,11 +73,23 @@ const PACKS: Pack[] = [
     ],
   },
   {
-    naam: "Megapack 3", jaar: "1998",
+    naam: "Megapack 3", jaar: "2000",
     titels: [
-      { naam: "De Duistere Dierendiefstal", vak: "Het dierenrijk in, achter een dierendief aan.", jaar: "1998", url: null },
-      { naam: "De Snelle Sommenrace", vak: "Nog een race, met nog snellere sommen.", jaar: "1998", url: null },
-      { naam: "De Reusachtige Letterraket", vak: "Woordenschat aan boord van de letterraket.", jaar: "1998", url: null },
+      {
+        naam: "De Duistere Dierendiefstal", vak: "Zoek in vijf werelddelen de gestolen dieren en breng ze thuis.", jaar: "1999",
+        // The biology port, from ../RedCatDuistereDierendiefstal.
+        url: "/de-duistere-dierendiefstal/",
+      },
+      {
+        naam: "De Snelle Sommenrace", vak: "Race door Europa en rijd door het goede antwoord.", jaar: "1999",
+        // The 3D kart race, from ../RedCatSnelleSommenrace.
+        url: "/de-snelle-sommenrace/",
+      },
+      {
+        naam: "De Reusachtige Letterraket", vak: "Verzamel de letterkisten en houd de raket aan de grond.", jaar: "2000",
+        // The language port, from ../RedCatReusachtigeLetterraket.
+        url: "/de-reusachtige-letterraket/",
+      },
       {
         naam: "De Knallende Komeet", vak: "Liedjes en verhalen van RedCat, Brutus en Max — de bonus-audio-cd.", jaar: "1998",
         // The audio-cd port, from ../RedCatKnallendeKomeet.
@@ -121,8 +131,7 @@ export default function App() {
         <p className="intro">
           De klassieke RedCat-spellen, stuk voor stuk nagebouwd in de
           browser, met originele graphics, origineel geluid en originele
-          spelregels. Negen titels zijn speelbaar; de rest van de twaalf
-          staat nog in de kast.
+          spelregels. Alle twaalf titels zijn speelbaar.
         </p>
       </header>
 
